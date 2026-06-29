@@ -1,5 +1,5 @@
 export const siteConfig = {
-  businessName: "Nome Centro Estetico", // TODO: sostituire con il nome reale
+  businessName: " Centro Estetico M", // TODO: sostituire con il nome reale
   tagline: "Centro estetico & benessere",
   websiteObjective:
     "Attirare nuove clienti, mostrare i servizi con i prezzi e rendere facilissimo prenotare via WhatsApp o telefono.",
