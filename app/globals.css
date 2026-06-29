@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-espresso antialiased;
+  }
+
+  /* Spazio extra in fondo su mobile per non coprire i contenuti
+     con la barra CTA fissa. */
+  @media (max-width: 767px) {
+    body {
+      padding-bottom: 5rem;
+    }
+  }
+}
